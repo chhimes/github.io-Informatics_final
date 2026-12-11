@@ -18,11 +18,11 @@
 
 .about, .interests, .goals {
   max-width: 800px;
-  margin: 25px auto;
+  margin: auto;
   padding: 50px 25px;
   background-color: #285C3A;
   color: white;
-  border-radius: 15pxl;
+  border-radius: 40px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 
