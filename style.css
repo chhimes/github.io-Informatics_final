@@ -16,6 +16,20 @@
   text.align: center;
 }
 
+.about, .interests, .goals {
+  max-width: 800px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.about h2, .interest h2, .goals h2 {
+  text-align: center;
+}
+
+.about p, .interest p, .goals p {
+  text-align: left;
+  line-height: 1.6;
+}
 
 
 body {
