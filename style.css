@@ -22,11 +22,11 @@
   padding: 60px 20px;
 }
 
-.about h2, .interest h2, .goals h2 {
+.about h2, .interests h2, .goals h2 {
   text-align: center;
 }
 
-.about p, .interest p, .goals p {
+.about p, .interests p, .goals p {
   text-align: left;
   line-height: 1.6;
 }
