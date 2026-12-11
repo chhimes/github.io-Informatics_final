@@ -6,6 +6,15 @@
   border-radius: 30px;
   box-shadow: rgba(0, 0, 0, 0.2)
 }
+/* Check Out My Informatics Work */
+.hero a {
+  display: inline-block;
+  background-color: #285C3A;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s; 
   
 
 /* About me page */
