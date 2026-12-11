@@ -3,6 +3,8 @@
   background-color: #285C3A;
   padding: 15px 40px;
   display: flex;
+  border-radius: 30px;
+  box-shadow: rgba(0, 0, 0, 0.2)
 }
   
 
@@ -47,7 +49,7 @@
 
 
 body {
-  background-color: #5A7247;
+  background-color: #C5D5B0;
 }
 
 .my-work {
