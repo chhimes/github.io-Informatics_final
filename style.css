@@ -17,8 +17,8 @@
 }
 
 .about, .interests, .goals {
-  max-width: 25px 800px;
-  margin: auto;
+  max-width: 800px;
+  margin: 25px auto;
   padding: 50px 25px;
   background-color: #285C3A;
   color: white;
