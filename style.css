@@ -3,6 +3,8 @@
   background-color: #285C3A;
   padding: 15px 40px;
   display: flex;
+  justify-content: spacebetween;
+  align-items: center;
   border-radius: 30px;
   box-shadow: rgba(0, 0, 0, 0.2)
 }
