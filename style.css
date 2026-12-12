@@ -15,7 +15,7 @@
 .navbar a:visited,
 .navbar a:active {
   color:white;
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 
