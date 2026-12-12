@@ -1,6 +1,7 @@
 /* Navigation Bar */
 .navbar {
   background-color: #285C3A;
+  color:white;
   padding: 15px 40px;
   display: flex;
   justify-content: space-between;
