@@ -157,20 +157,16 @@ body {
   border-radius: 15px;
 }
 
-.pdf-viewer {
-  width: 100%;
-  display: none;
-  height: 600px;
-  border-radius: 15px;
-  margin-top: 20px;
+.graph-section a {
+  display: inline-block;
+  background-color: #285C3A
+  color: white;
+  padding: 12px 22px;
+  border-radius: 25px;
+  text-decoration: underline;
+  font-weight: bold;
+  margin-top: 10px;
 }
-/* Mobile Devices */
-  @media (max-width: 600px) {
-    .pdf-viewer {
-      display: none;
-    }
-  }
-  
   
   
   
