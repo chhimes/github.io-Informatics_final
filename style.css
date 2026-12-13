@@ -117,3 +117,45 @@ body {
   margin-top: 15px;
 }
 
+/* R Data Representation */
+
+.graph-section {
+  margin-top: 35px;
+  padding: 20px;
+  background-color: #D5E6D8;
+  color: #1F3D2B;
+  border-radius: 25px;
+}
+
+.graph-section h3 {
+  text-align: center;
+  font-size: 22px;
+  margin-top: 5px;
+}
+
+.graph-section p {
+  text-align: left;
+  line-height: 1.7;
+}
+
+.graph-section summary {
+  cursor: pointer;
+  background-color: #285C3A;
+  color: white;
+
+.graph-section summary:hover {
+  background-color: #90EE90;
+  color: #1F3D2B;
+}
+
+.graph-section img {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  margin: 25px 0;
+  border-radius: 15px;
+}
+  
+  
+  
