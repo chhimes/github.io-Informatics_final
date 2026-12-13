@@ -86,3 +86,22 @@ body {
   margin: 20px auto;
   border-radius: 15px;
 }
+
+/* My Artwork */
+.artwork {
+  text-align: left;
+  margin-top: 25px;
+}
+
+.artwork img {
+  width: 100%
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 0;
+}
+
+.artwork a {
+  display: inline-block;
+  margin-top: 15px;
+}
