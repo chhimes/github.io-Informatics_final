@@ -74,9 +74,7 @@ body {
   background-color: #C5D5B0;
 }
 
-.my-work {
-  
-}
+/* My Work-------> */
 
 .work-card img {
   width: 100%;
@@ -105,3 +103,17 @@ body {
   display: inline-block;
   margin-top: 15px;
 }
+
+/* Strudel Project */
+.strudel-project {
+  margin-top: 25px;
+}
+.strudel-player {
+  border-radius: 20px; 
+  display: block;
+}
+.strudel-project a {
+  display: inline block;
+  margin-top: 15px;
+}
+
