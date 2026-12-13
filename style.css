@@ -85,6 +85,16 @@ body {
   border-radius: 15px;
 }
 
+.word-card h2 {
+  text-align: center;
+  font-size: 30px;
+  color: #FFFFFF;
+  margin-top: 0;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #90EE90;
+}
+
 /* My Artwork */
 .artwork {
   text-align: left;
